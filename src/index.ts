@@ -121,14 +121,15 @@ export default {
           }, 413);
         }
 
-        const aiResponse = await env.AI.run(MODEL, {
-          task: "query",
-          image,
-          question: FACE_ANALYSIS_PROMPT,
-          reasoning: true,
-          max_tokens: 4096,
-          temperature: 0.2
-        });
+       const aiResponse = await env.AI.run(MODEL, {
+  task: "query",
+  image,
+  question: FACE_ANALYSIS_PROMPT,
+  reasoning: true,
+  max_tokens: 4096,
+  temperature: 0.2,
+  stream: false
+});
 
         const result = aiResponse as {
           answer?: string;
