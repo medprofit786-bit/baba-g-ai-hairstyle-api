@@ -8,7 +8,6 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20261128.0",
     "typescript": "^5.9.0",
     "wrangler": "^4.0.0"
   }
