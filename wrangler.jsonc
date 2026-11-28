@@ -1,0 +1,10 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "baba-g-ai-hairstyle-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-28",
+  "ai": {
+    "binding": "AI"
+  }
+}
